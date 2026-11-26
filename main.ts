@@ -8,7 +8,7 @@ import { join } from "node:path";
 
 // The entry: a reversal — the expected 3am confession ("it works, no
 // idea why") flips into a plea: do not touch it, do not ask, and above
-// all do not deploy it before coffee.
+// all do not deploy it before coffee. 115 characters, inside the 139 cap.
 const ENTRY =
   "fix: it works now and I have no idea why. Do not touch it, do not ask me, and never deploy it before my 3am coffee.";
 
